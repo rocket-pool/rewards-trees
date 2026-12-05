@@ -1,0 +1,680 @@
+{
+  "rewardsFileVersion": 4,
+  "rulesetVersion": 11,
+  "network": "testnet",
+  "index": 288,
+  "startTime": "2026-12-03T00:00:24Z",
+  "endTime": "2026-12-05T00:00:12Z",
+  "consensusStartBlock": 4503552,
+  "consensusEndBlock": 4517951,
+  "executionStartBlock": 4135665,
+  "executionEndBlock": 4148816,
+  "intervalsPassed": 1,
+  "merkleRoot": "0xea4adf92858175b83056cbd08493a6d7581196229520833752c1e88069e48306",
+  "totalRewards": {
+    "protocolDaoRpl": "1434433746820942482003",
+    "totalCollateralRpl": "3651285900998762681415",
+    "totalOracleDaoRpl": "130403067892812952908",
+    "totalSmoothingPoolEth": "78063963593858066",
+    "poolStakerSmoothingPoolEth": "58653059527399754",
+    "nodeOperatorSmoothingPoolEth": "13328381198293007",
+    "totalNodeWeight": "63853448781984873373428",
+    "totalVoterShareEth": "6082522868165305",
+    "smoothingPoolVoterShareEth": "6082522868165312",
+    "totalPdaoShareEth": "0"
+  },
+  "networkRewards": {
+    "0": {
+      "collateralRpl": "3651285900998762681415",
+      "oracleDaoRpl": "130403067892812952908",
+      "smoothingPoolEth": "19410904066458312"
+    }
+  },
+  "nodeRewards": {
+    "0x00db81240d2eb64e4a948f3b25866751afb685d3": {
+      "rewardNetwork": 0,
+      "collateralRpl": "26857878514035053691",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "52880317966663",
+      "merkleProof": [
+        "0x91c25315fb3cca7763118ed7419a310bb088aa84e1ad3c692f69cd3c66c15107",
+        "0xb996b981a3315af50767710c27e53dee326b35ac239bf0a7398600823f5c6347",
+        "0x60bf8e9c902059471ee0c76ccef3de4e47ef218a0e4936742db35b971abceaf1",
+        "0xaebfba462fd9cc92a1fd875d6c112465a67b0d03b68bb033823cb0beab3ab5a2",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x03f56480aeef3f6c39eeb5ae42469ba3f62b8622": {
+      "rewardNetwork": 0,
+      "collateralRpl": "9751588200132636162",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x3c31d48232eea05ca11b96172235453ac4aa8578db1012cc4d7441e7abb4e957",
+        "0x733f39013cacc214b0637a60d972379699701051315386a3fcac49ceef5ffa97",
+        "0x049d0c84b0c4544864366d7a0ee5ed4f5ea717e49304cff4384c86a5338c36fe",
+        "0xdccc82a3d7832fe69b68a6ff95f602e98f4aafeeaca09bffc32acd7894107742",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x098ccb0b0ab046774c8ce75ba8e2a476357292d7": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "43467689297604317636",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x123ddeee11fab3f1ec2ac30a6a27b19993dde22e6369d3891dd739d946a0c78a",
+        "0x597d5b784725cc9f8755907fef8de17df65eb93497bb3f7c0ff7bfa65ee32d2b",
+        "0x1e2d68be4335944c6a61bb162041dc7bebe90cd28749da4de4a3ebdd1493c4ac",
+        "0x696b4b5684e981cff20aec83e4cb0f5255a93e30ac1d8ec6e60e585061c219b8",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x0f6309b7e4f26548ff3ccaf80abbbac6c21d61ac": {
+      "rewardNetwork": 0,
+      "collateralRpl": "23880749813928109626",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xa2af1b05881b6a4b2c3726ac791d169ffc7372fe45d4499e2e3bc0cb7cf62bbd",
+        "0x71d2f5631775a0762059fbe505fb5cd007fe8d1fe7af6ed082609fe62421e75b",
+        "0x60bf8e9c902059471ee0c76ccef3de4e47ef218a0e4936742db35b971abceaf1",
+        "0xaebfba462fd9cc92a1fd875d6c112465a67b0d03b68bb033823cb0beab3ab5a2",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x106ad0495ce690d5101b6e592128132976046ce5": {
+      "rewardNetwork": 0,
+      "collateralRpl": "6522451550732712531",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x9aff3cb0e01c580ebc71f35b16af474b59765377bee82a3480af4500f00bdd22",
+        "0x71d2f5631775a0762059fbe505fb5cd007fe8d1fe7af6ed082609fe62421e75b",
+        "0x60bf8e9c902059471ee0c76ccef3de4e47ef218a0e4936742db35b971abceaf1",
+        "0xaebfba462fd9cc92a1fd875d6c112465a67b0d03b68bb033823cb0beab3ab5a2",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x13aede793454d12b77681589d0af528bc835fb8a": {
+      "rewardNetwork": 0,
+      "collateralRpl": "27767148680031990039",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x5e46cf963758fcaa3be91fc87ff1bfac8b3df74be2d16c4be7a1bbd7d2268535",
+        "0x959b55f004f9b10fda7a9b2100c3f385d9bba15317c0bc87acb04c0b6651233f",
+        "0x0e72b5bacbc597c2749476955861563e112471dd971339257f2f7fc0e4294840",
+        "0xab568ed109a8d0d3530d5c1f50e3f630b89e5bb1403d76dab78777bd27967d7f",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x2176f0628c88473702b0fdbab52bc06afeece816": {
+      "rewardNetwork": 0,
+      "collateralRpl": "10958269278230725590",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "6755901137432",
+      "merkleProof": [
+        "0xb443bf7c7d14094316ab57eda3a4d520844c202ea543c78071a6ff0c45f92d10",
+        "0x03cb38021e2af05c1542b9bf6a1b6fd77a9e4ed1120c62ae79b0c42dce891339",
+        "0x9c5fb269f42f43c50ab44ed3c958bfe9cc249a0387edcf47f4d14d971c5fc01f",
+        "0xb89656c9660e13a8fc82166552b7eae575c9981f5686305574ad665a74bca02d",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0x297ef1fe638ba10ea908ae3d9436e7b0e27a752a": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "43467689297604317636",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xb54148334bffe7e0b8419dd9048e2dc22959aceee479be17bbdcf01d32bc99f5",
+        "0x7ad405caab5c28b200a0e8caada9f80ca0f3c126aa37c44b71f52aaf826fc0ea",
+        "0x9c5fb269f42f43c50ab44ed3c958bfe9cc249a0387edcf47f4d14d971c5fc01f",
+        "0xb89656c9660e13a8fc82166552b7eae575c9981f5686305574ad665a74bca02d",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0x33b0970710da71c6ced0f305a70350cfe930fc10": {
+      "rewardNetwork": 0,
+      "collateralRpl": "1826378213041616021660",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "3377950568722046",
+      "merkleProof": [
+        "0x5fa3aee0d6c3e0c261f4e47058bf31c4573d629d2ad92f950d3376d9f1d2b953",
+        "0xe73137db4902075ec476301692cc7ae9b3f3137461c17eb182eecaa66ab19273",
+        "0x16f6b40d5d60363d80475812e54bcee351fb25813f26d9daeea0af3705ed4418",
+        "0xab568ed109a8d0d3530d5c1f50e3f630b89e5bb1403d76dab78777bd27967d7f",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x35e5f99700d34dca36abef484ce398e4ed473bc1": {
+      "rewardNetwork": 0,
+      "collateralRpl": "81214638494881305800",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "84936847646137",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x3ac2ef9cb0a3bf17ac1471a9c16850e2fd38b7b5da1d0e3c3bef227c8caf036d",
+        "0x733f39013cacc214b0637a60d972379699701051315386a3fcac49ceef5ffa97",
+        "0x049d0c84b0c4544864366d7a0ee5ed4f5ea717e49304cff4384c86a5338c36fe",
+        "0xdccc82a3d7832fe69b68a6ff95f602e98f4aafeeaca09bffc32acd7894107742",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x3a04397533d2854b075e53c6c01517abd31e24ec": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "6373709258598438",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x6d74ce944d90d4a747bcf8e246e2d39300ea5ae896dba13e661888800aaa8eb6",
+        "0x9b16c833973dac17ac938ad4f63f3baa6421adfb9d9a4f31b65c0eb0f4061d6e",
+        "0x16f6b40d5d60363d80475812e54bcee351fb25813f26d9daeea0af3705ed4418",
+        "0xab568ed109a8d0d3530d5c1f50e3f630b89e5bb1403d76dab78777bd27967d7f",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x3b5c5dfd27788091998cc6b626f083f526839214": {
+      "rewardNetwork": 0,
+      "collateralRpl": "1250551150876753721848",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "6378785617773432",
+      "voterShareEth": "2312938219014926",
+      "merkleProof": [
+        "0xb53a1806876790342a3d637aca725cdac593fc555682d6ae4da3390590ed320a",
+        "0x03cb38021e2af05c1542b9bf6a1b6fd77a9e4ed1120c62ae79b0c42dce891339",
+        "0x9c5fb269f42f43c50ab44ed3c958bfe9cc249a0387edcf47f4d14d971c5fc01f",
+        "0xb89656c9660e13a8fc82166552b7eae575c9981f5686305574ad665a74bca02d",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0x3c85d3bbb824229549798e9824c5a8c848e3a6a0": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "51841254590026",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x0ef7584115420261a325d4dbcc1f0f8808aa5c1715ebe4d053bb53b438d2830d",
+        "0xfc4d02f96b24e9b3b01f98c1540aaca52590207f788a251c2b543e748361e832",
+        "0x1e2d68be4335944c6a61bb162041dc7bebe90cd28749da4de4a3ebdd1493c4ac",
+        "0x696b4b5684e981cff20aec83e4cb0f5255a93e30ac1d8ec6e60e585061c219b8",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x3e2e95430a0a4d6e5a4e59afdf5e3ee412a58261": {
+      "rewardNetwork": 0,
+      "collateralRpl": "2016456546364707145",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xde3b370a9b85016269dd770362956cde9a3e7ae07dc397bb2e6059954c22a98c",
+        "0x8ce004a69ae6ee4d995890aad9cffca93075a14370f749677294cc0996263e72",
+        "0xb4c11951957c6f8f642c4af61cd6b24640fec6dc7fc607ee8206a99e92410d30",
+        "0x5bcf818f73a98fc861fa1a41b30386e8fdb2252904810cf11d9378a4f46b6ee0",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0x4132a6118898eba5371b701f0c980fd41874bf08": {
+      "rewardNetwork": 0,
+      "collateralRpl": "25569294982538359711",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xca7d54d6a0711c2f82f4b10d70a9fc69371438fe2aa96696d2f4b1e90f321a6f",
+        "0x438d7133bfca9be298990b2b4b311fc26de53dfc3124d3b8ddc7a9f01bf5114a",
+        "0xe32e3773c7a4d81940efd279fa3b42fc230b2bb63958b25ec3268d0f1d84f16d",
+        "0xb89656c9660e13a8fc82166552b7eae575c9981f5686305574ad665a74bca02d",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0x4717c728acdf3aaf4ca6c1e86be9cfe1afb1cd69": {
+      "rewardNetwork": 0,
+      "collateralRpl": "57182281781918547337",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "105760635933327",
+      "merkleProof": [
+        "0x461da78555dc6cfc2151629b6920d69a3b7f7f633c4bdbe6dc03bf0077f1569e",
+        "0x3bcdbb27634a8f6d2a1ee10fe80981d4711c5f5b2b3f94fc024e341f203f08a1",
+        "0x049d0c84b0c4544864366d7a0ee5ed4f5ea717e49304cff4384c86a5338c36fe",
+        "0xdccc82a3d7832fe69b68a6ff95f602e98f4aafeeaca09bffc32acd7894107742",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x4d19de4a5a1b1b36ebab3d5c32c01061fbde328d": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "38285390424804",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x03d406ddddd71adf561f064b9482772a16911d9036dba0bf0549cc8954eb74da",
+        "0xc838a51b960399fc7bbbc226f1175afda59be1f3d93c38e9abd8453f2f638f19",
+        "0xce6c3a1fb1afffe91ae74fb9a879eeeeb366d08d5fb005608e79b2c7805de040",
+        "0x696b4b5684e981cff20aec83e4cb0f5255a93e30ac1d8ec6e60e585061c219b8",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x4e5d7d6404c80cd78b5714cb5290e9a0b58cffaf": {
+      "rewardNetwork": 0,
+      "collateralRpl": "5770571098404302454",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xc39482ffc925fa389096eff99b741fd3bc86abf1e4f9585ef7c461f9822bb8af",
+        "0xeb7db6bbf3b27d7e52afa2d94e6377a1c472ca123bedc771c18f9ffbcaad4192",
+        "0xe32e3773c7a4d81940efd279fa3b42fc230b2bb63958b25ec3268d0f1d84f16d",
+        "0xb89656c9660e13a8fc82166552b7eae575c9981f5686305574ad665a74bca02d",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0x531e5da0f828acd4a6b589e056c61cdaed242230": {
+      "rewardNetwork": 0,
+      "collateralRpl": "18263782130384542651",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xd74a6860358ae5ae879c8476dd32d71801af42c52472065fbe6bc68e10e5b462",
+        "0x438d7133bfca9be298990b2b4b311fc26de53dfc3124d3b8ddc7a9f01bf5114a",
+        "0xe32e3773c7a4d81940efd279fa3b42fc230b2bb63958b25ec3268d0f1d84f16d",
+        "0xb89656c9660e13a8fc82166552b7eae575c9981f5686305574ad665a74bca02d",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0x574add89f673dec1f627660c3d28805fd9e0aff5": {
+      "rewardNetwork": 0,
+      "collateralRpl": "4394635848771603313",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x6244b38aab8da36fe14a37b078edd9b374d2855c9cc26fb86f81669936db64aa",
+        "0xe73137db4902075ec476301692cc7ae9b3f3137461c17eb182eecaa66ab19273",
+        "0x16f6b40d5d60363d80475812e54bcee351fb25813f26d9daeea0af3705ed4418",
+        "0xab568ed109a8d0d3530d5c1f50e3f630b89e5bb1403d76dab78777bd27967d7f",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x58b044b39d900ae283c0255986cd2b9b4f8a68d9": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "6380898404134",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xb7e69a93f049cf2f35b62e86145ede0e33846a389d8729a1acf3e61afc4cef3b",
+        "0x7ad405caab5c28b200a0e8caada9f80ca0f3c126aa37c44b71f52aaf826fc0ea",
+        "0x9c5fb269f42f43c50ab44ed3c958bfe9cc249a0387edcf47f4d14d971c5fc01f",
+        "0xb89656c9660e13a8fc82166552b7eae575c9981f5686305574ad665a74bca02d",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0x5aea3f1cf71816cf0b343a2c754e2b33bba1ac41": {
+      "rewardNetwork": 0,
+      "collateralRpl": "4512798698042917378",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x753be5ff713fc13b594dc07d733c5eb22724b82ce60f6f65aac4e42a9f1db384",
+        "0x99e032adea4ee177331ace3dbd2eb3256a3b8de75c3fe053aeca4d134095f8a9",
+        "0x64b2016d9d267e978a41ef01b718fc0a2828e996eb67940140deb8be44b3acbe",
+        "0xaebfba462fd9cc92a1fd875d6c112465a67b0d03b68bb033823cb0beab3ab5a2",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x7b12b34f7e4a0e38110e49abab0a93f0a24b0501": {
+      "rewardNetwork": 0,
+      "collateralRpl": "57182281781918547337",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "52880317966663",
+      "merkleProof": [
+        "0x98a02b24923bd5b15b3eded739187c4d978f07ce321141897a30fa08f6924284",
+        "0xb996b981a3315af50767710c27e53dee326b35ac239bf0a7398600823f5c6347",
+        "0x60bf8e9c902059471ee0c76ccef3de4e47ef218a0e4936742db35b971abceaf1",
+        "0xaebfba462fd9cc92a1fd875d6c112465a67b0d03b68bb033823cb0beab3ab5a2",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x8098e464d13b0b8935d604bbe16d4147b1f82a39": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "76556601075376",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x09c6ae117d65b9eb72897355ecf9dc596e28ba9b3ce4966ab5dc39bd57fad99f",
+        "0x8db1ab858970cfc44634573aa255f72fd27fc3a5a60aef05cd98956cb4797c1f",
+        "0xce6c3a1fb1afffe91ae74fb9a879eeeeb366d08d5fb005608e79b2c7805de040",
+        "0x696b4b5684e981cff20aec83e4cb0f5255a93e30ac1d8ec6e60e585061c219b8",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x89e860c8feb86d9f54ad4d7d6bcbe019eb1d6c24": {
+      "rewardNetwork": 0,
+      "collateralRpl": "16075651778237383567",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x77adb622eb51b051c70b5f49e077e39e57afe39fea8ac9173e311f81f671c298",
+        "0x99e032adea4ee177331ace3dbd2eb3256a3b8de75c3fe053aeca4d134095f8a9",
+        "0x64b2016d9d267e978a41ef01b718fc0a2828e996eb67940140deb8be44b3acbe",
+        "0xaebfba462fd9cc92a1fd875d6c112465a67b0d03b68bb033823cb0beab3ab5a2",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x8e2c52a145454e2f039e1a759538057475b2abda": {
+      "rewardNetwork": 0,
+      "collateralRpl": "495627392284813305",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x530a2c251193d618c3444e1c851197a166b87f2f29cf917cc738dcc1123ec519",
+        "0x497013ba4f0fc716cd51fc4545776e1235064152c7c6da0ff2b2e6c1921657ad",
+        "0x0e72b5bacbc597c2749476955861563e112471dd971339257f2f7fc0e4294840",
+        "0xab568ed109a8d0d3530d5c1f50e3f630b89e5bb1403d76dab78777bd27967d7f",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0x8f3e5b1ff90ef5b8bf19762419422f442f165f77": {
+      "rewardNetwork": 0,
+      "collateralRpl": "6871382750914576479",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x2076f0b56013fe17d4348a8c9e4e8975d9d33d153ce620b3ebeb5070b08f9c0c",
+        "0x9ced3955bab1a4344bee0c967462837b29b4fbaf477dd9e856b493326f6d0e36",
+        "0xfd32aaf4398bab58f439581e87763dd2abb0aa3cec6939288b96b1712af925c1",
+        "0xdccc82a3d7832fe69b68a6ff95f602e98f4aafeeaca09bffc32acd7894107742",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xa5a8a27f0cb7cbe554140eb96bc1d55da3360551": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "93350180356775",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x70d8923df251e590debd67aff5c321ebae6f369512591b6c98f39dddd330f43a",
+        "0x9b16c833973dac17ac938ad4f63f3baa6421adfb9d9a4f31b65c0eb0f4061d6e",
+        "0x16f6b40d5d60363d80475812e54bcee351fb25813f26d9daeea0af3705ed4418",
+        "0xab568ed109a8d0d3530d5c1f50e3f630b89e5bb1403d76dab78777bd27967d7f",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xac467aaaa0193e271508d0a69435de75cfd0d746": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "43467689297604317636",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x292a41527a111b61f2426ccb92ae8cc60242a004b1ab90a84c5b1bcc656f3deb",
+        "0x9ced3955bab1a4344bee0c967462837b29b4fbaf477dd9e856b493326f6d0e36",
+        "0xfd32aaf4398bab58f439581e87763dd2abb0aa3cec6939288b96b1712af925c1",
+        "0xdccc82a3d7832fe69b68a6ff95f602e98f4aafeeaca09bffc32acd7894107742",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xac636d81cbeda604a73b386d15dfef8c5032f389": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "6324179307208",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x33a1bb3bf50d5a13d393a2c4db2dae6c6731f82d8c16601c4af6dc2db2d491f3",
+        "0xeb7e6e385184bf7f911bf5d1f4d7e391303bd0f04f574dcc1ef99ce1eb0b456a",
+        "0xfd32aaf4398bab58f439581e87763dd2abb0aa3cec6939288b96b1712af925c1",
+        "0xdccc82a3d7832fe69b68a6ff95f602e98f4aafeeaca09bffc32acd7894107742",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xad4ebdcc4b8046e30082ab431610a1bd4f00bb82": {
+      "rewardNetwork": 0,
+      "collateralRpl": "21724451229257490787",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x0ecf868f7668200cf82bdf44d11e7736505860b9997dbdc2ce81ff35963ce101",
+        "0xfc4d02f96b24e9b3b01f98c1540aaca52590207f788a251c2b543e748361e832",
+        "0x1e2d68be4335944c6a61bb162041dc7bebe90cd28749da4de4a3ebdd1493c4ac",
+        "0x696b4b5684e981cff20aec83e4cb0f5255a93e30ac1d8ec6e60e585061c219b8",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xb21b4c406eee90d241dec7b46978b29ce5b09010": {
+      "rewardNetwork": 0,
+      "collateralRpl": "1753323084516916094",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xbb9230da333fd3cd701ca8d7166699a7206cd64ce6ce664f592d57326e8f6647",
+        "0xeb7db6bbf3b27d7e52afa2d94e6377a1c472ca123bedc771c18f9ffbcaad4192",
+        "0xe32e3773c7a4d81940efd279fa3b42fc230b2bb63958b25ec3268d0f1d84f16d",
+        "0xb89656c9660e13a8fc82166552b7eae575c9981f5686305574ad665a74bca02d",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0xbb515e2833b671fcbb2933b9719da1c05b956f51": {
+      "rewardNetwork": 0,
+      "collateralRpl": "36359524099353147362",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "52880317966663",
+      "merkleProof": [
+        "0x07a459c25f62d91cdf12faf102f980910f797f6771a1b5d69f9faa697eb94d49",
+        "0xc838a51b960399fc7bbbc226f1175afda59be1f3d93c38e9abd8453f2f638f19",
+        "0xce6c3a1fb1afffe91ae74fb9a879eeeeb366d08d5fb005608e79b2c7805de040",
+        "0x696b4b5684e981cff20aec83e4cb0f5255a93e30ac1d8ec6e60e585061c219b8",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xc46696f1ea8baba1167261ffb4fcc5405f4ea433": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "12761796808268",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x796099e49d64307ff31b576bbc5e587a6cca36a28f81d1002d373bcfa5bc432d",
+        "0x697febad45ae2b940a3cbc9b274ca5ae2d5881c4c83cf98c4146add1dcfc7a83",
+        "0x64b2016d9d267e978a41ef01b718fc0a2828e996eb67940140deb8be44b3acbe",
+        "0xaebfba462fd9cc92a1fd875d6c112465a67b0d03b68bb033823cb0beab3ab5a2",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xcb1b09c67321ba191a47bb05222107eab9e919da": {
+      "rewardNetwork": 0,
+      "collateralRpl": "28591140890959273665",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "52880317966663",
+      "merkleProof": [
+        "0x1f3d1e8368c9e3bb7673c1ddff7241e705beecc50008e6e08a9795a0aad5b264",
+        "0x597d5b784725cc9f8755907fef8de17df65eb93497bb3f7c0ff7bfa65ee32d2b",
+        "0x1e2d68be4335944c6a61bb162041dc7bebe90cd28749da4de4a3ebdd1493c4ac",
+        "0x696b4b5684e981cff20aec83e4cb0f5255a93e30ac1d8ec6e60e585061c219b8",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xcda9f9ccb56d7e09342163a1cadb78349167d07c": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "110711475784251",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x49d3c9479703ad8914803e4dc6284ad5e7ac96c8c7c63f92582b94f3c6aac583",
+        "0x497013ba4f0fc716cd51fc4545776e1235064152c7c6da0ff2b2e6c1921657ad",
+        "0x0e72b5bacbc597c2749476955861563e112471dd971339257f2f7fc0e4294840",
+        "0xab568ed109a8d0d3530d5c1f50e3f630b89e5bb1403d76dab78777bd27967d7f",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xd7437c0534332ed89d920049c84bbbf4fdf275a9": {
+      "rewardNetwork": 0,
+      "collateralRpl": "6863021283728283070",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "0x55271a9c2ea68cb82d2ce3aec96cd5b5a2ec4f7ed2f1913f5ca95427b8d72035",
+        "0xb4c11951957c6f8f642c4af61cd6b24640fec6dc7fc607ee8206a99e92410d30",
+        "0x5bcf818f73a98fc861fa1a41b30386e8fdb2252904810cf11d9378a4f46b6ee0",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    },
+    "0xdfe59f022d0c6ad74dc0f4cfe8b954418499e676": {
+      "rewardNetwork": 0,
+      "collateralRpl": "28591140890959273665",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "25050934475489",
+      "voterShareEth": "52880317966663",
+      "merkleProof": [
+        "0x38c2ea49f12aed2b15b8fad48a014060a671f74a7a5aec22ad7822627903f446",
+        "0xeb7e6e385184bf7f911bf5d1f4d7e391303bd0f04f574dcc1ef99ce1eb0b456a",
+        "0xfd32aaf4398bab58f439581e87763dd2abb0aa3cec6939288b96b1712af925c1",
+        "0xdccc82a3d7832fe69b68a6ff95f602e98f4aafeeaca09bffc32acd7894107742",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xe58935cb9dfe6ef3550ea202380f7314cba089b4": {
+      "rewardNetwork": 0,
+      "collateralRpl": "0",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "10131711276753",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x4263cd88b7a74bd155b974a4204db91072a4b700ecdf7e29f9e8d74209b92ba1",
+        "0x3bcdbb27634a8f6d2a1ee10fe80981d4711c5f5b2b3f94fc024e341f203f08a1",
+        "0x049d0c84b0c4544864366d7a0ee5ed4f5ea717e49304cff4384c86a5338c36fe",
+        "0xdccc82a3d7832fe69b68a6ff95f602e98f4aafeeaca09bffc32acd7894107742",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xe8325f5f4486c2ff2ac7b522fbc9eb249d46c936": {
+      "rewardNetwork": 0,
+      "collateralRpl": "3612396378669821435",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x0938d5041ac5b2f9539e995ee298f482e45a80d347cc280941c9230b56835e62",
+        "0x8db1ab858970cfc44634573aa255f72fd27fc3a5a60aef05cd98956cb4797c1f",
+        "0xce6c3a1fb1afffe91ae74fb9a879eeeeb366d08d5fb005608e79b2c7805de040",
+        "0x696b4b5684e981cff20aec83e4cb0f5255a93e30ac1d8ec6e60e585061c219b8",
+        "0xba9afa846b3a26a74c0a50c1a4bbc87188aff10122f3506f6656c71a88bcca95",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xec17563faa3ef6be181ff8cebcd2cd35b5940375": {
+      "rewardNetwork": 0,
+      "collateralRpl": "8504482500091637049",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "14715953524259",
+      "merkleProof": [
+        "0x85f063ce9c9d793b983800ffe58fd46b30ea8775bdcdca18fc34952b728c7b9d",
+        "0x697febad45ae2b940a3cbc9b274ca5ae2d5881c4c83cf98c4146add1dcfc7a83",
+        "0x64b2016d9d267e978a41ef01b718fc0a2828e996eb67940140deb8be44b3acbe",
+        "0xaebfba462fd9cc92a1fd875d6c112465a67b0d03b68bb033823cb0beab3ab5a2",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xf0ba4250c4fa490b8297a82f5aced85df08c7a60": {
+      "rewardNetwork": 0,
+      "collateralRpl": "6478086344697652753",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "0",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0x562a57245e7f2e0da7a79ac176779b33a9b2b05f73c6a8622e1a2d59ab9076da",
+        "0x959b55f004f9b10fda7a9b2100c3f385d9bba15317c0bc87acb04c0b6651233f",
+        "0x0e72b5bacbc597c2749476955861563e112471dd971339257f2f7fc0e4294840",
+        "0xab568ed109a8d0d3530d5c1f50e3f630b89e5bb1403d76dab78777bd27967d7f",
+        "0x70be2b36ae7120a3b290230c609341a7517a256d14a5487e5ee226767dbd5a93",
+        "0x325e06160a01c04bda8633acdc7f4ee2bc34383fd82c2f23cda8e1478f813dd6"
+      ]
+    },
+    "0xfff4adc01c071dd42c2e08fa437db046c88ce212": {
+      "rewardNetwork": 0,
+      "collateralRpl": "46591481056406607911",
+      "oracleDaoRpl": "0",
+      "smoothingPoolEth": "59555051771916",
+      "voterShareEth": "0",
+      "merkleProof": [
+        "0xea37d1c60acfabdce4c5801cc6648c26e81e95f5df93bb77bd73ab7f28e23f2e",
+        "0x8ce004a69ae6ee4d995890aad9cffca93075a14370f749677294cc0996263e72",
+        "0xb4c11951957c6f8f642c4af61cd6b24640fec6dc7fc607ee8206a99e92410d30",
+        "0x5bcf818f73a98fc861fa1a41b30386e8fdb2252904810cf11d9378a4f46b6ee0",
+        "0xe58769b32a1beaf1ea27375a44095a0d1fb664ce2dd358e7fcbfb78c26a19344",
+        "0xb09d6f96558bff15750ce9a4921829c8a5069745e296937ff0a5123f04510a96"
+      ]
+    }
+  }
+}
